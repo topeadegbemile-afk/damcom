@@ -1,0 +1,15 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home2/damcomc5/damcom/
+    - /bin/cp -R app 
+    - /bin/cp -R bootstrap 
+    - /bin/cp -R config 
+    - /bin/cp -R database 
+    - /bin/cp -R public 
+    - /bin/cp -R resources 
+    - /bin/cp -R routes 
+    - /bin/cp -R storage 
+    - /bin/cp artisan 
+    - /bin/cp composer.json 
+    - /bin/cp composer.lock 
