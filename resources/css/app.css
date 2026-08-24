@@ -1,0 +1,593 @@
+/* =========================================================
+   DAMCOM WEBSITE STYLES
+   ========================================================= */
+
+:root {
+    --damcom-dark: #111111;
+    --damcom-black: #0b0b0b;
+    --damcom-gray: #666666;
+    --damcom-light: #f7f7f7;
+    --damcom-border: #e8e8e8;
+    --damcom-accent: #f5b400;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    color: var(--damcom-dark);
+    background: #ffffff;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.navbar {
+    min-height: 78px;
+    background: #ffffff !important;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    padding: 0;
+}
+
+.damcom-logo {
+    width: 145px;
+    height: auto;
+    display: block;
+}
+
+.navbar .nav-link {
+    color: #222222;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 12px !important;
+    transition: all 0.25s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--damcom-accent);
+}
+
+.btn-damcom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--damcom-dark);
+    color: #ffffff !important;
+    border: 1px solid var(--damcom-dark);
+    border-radius: 4px;
+    padding: 13px 24px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    transition: all 0.25s ease;
+}
+
+.btn-damcom:hover {
+    background: var(--damcom-accent);
+    border-color: var(--damcom-accent);
+    color: #111111 !important;
+}
+
+.btn-damcom-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--damcom-dark) !important;
+    border: 1px solid #222222;
+    border-radius: 4px;
+    padding: 13px 24px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.btn-damcom-outline:hover {
+    background: #111111;
+    color: #ffffff !important;
+}
+
+/* =========================================================
+   GENERAL
+   ========================================================= */
+
+.container {
+    max-width: 1180px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: #777777;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.damcom-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    background: #f7f7f7;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.damcom-hero h1 {
+    max-width: 760px;
+    font-size: clamp(44px, 6vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -3px;
+}
+
+.damcom-hero .lead {
+    max-width: 680px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-product-image {
+    position: relative;
+    padding: 25px;
+}
+
+.hero-product-image img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+
+.about-section {
+    background: #ffffff;
+}
+
+.about-highlight {
+    background: #f7f7f7;
+    border-radius: 8px;
+    padding: 35px;
+}
+
+.about-highlight-item {
+    display: flex;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.about-highlight-item:last-child {
+    border-bottom: none;
+}
+
+.about-highlight-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.about-stat {
+    padding: 20px 0;
+}
+
+.about-stat h3,
+.about-stat h4 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* =========================================================
+   SOLUTIONS
+   ========================================================= */
+
+.solution-card {
+    position: relative;
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid var(--damcom-border);
+    border-radius: 8px;
+    padding: 35px;
+    transition: all 0.3s ease;
+}
+
+.solution-card:hover {
+    transform: translateY(-7px);
+    border-color: #cccccc;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.solution-number {
+    font-size: 13px;
+    font-weight: 800;
+    color: #999999;
+    margin-bottom: 25px;
+}
+
+.solution-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 25px;
+}
+
+.solution-card h3,
+.solution-card h4 {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.solution-card ul {
+    padding-left: 18px;
+    color: #666666;
+}
+
+.solution-card li {
+    margin-bottom: 7px;
+}
+
+.solution-link {
+    display: inline-flex;
+    margin-top: 15px;
+    color: #111111;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.solution-link:hover {
+    color: var(--damcom-accent);
+}
+
+/* =========================================================
+   PRODUCTS
+   ========================================================= */
+
+.products-section {
+    background: #f7f7f7;
+}
+
+.product-card {
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    height: 250px;
+    overflow: hidden;
+    background: #eeeeee;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-content {
+    padding: 25px;
+}
+
+.product-content h3,
+.product-content h4 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.product-content p {
+    color: #666666;
+}
+
+.product-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #111111;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* =========================================================
+   PROJECTS
+   ========================================================= */
+
+.projects-section {
+    background: #ffffff;
+}
+
+.project-card {
+    overflow: hidden;
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+}
+
+.project-image {
+    height: 280px;
+    overflow: hidden;
+    background: #eeeeee;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-content {
+    padding: 25px;
+}
+
+/* =========================================================
+   DARK SECTIONS
+   ========================================================= */
+
+.about-dark-section {
+    background: #111111;
+    color: #ffffff;
+}
+
+.about-dark-section .section-label {
+    color: #999999;
+}
+
+.about-dark-section .section-title {
+    color: #ffffff;
+}
+
+.about-service-card {
+    height: 100%;
+    padding: 30px;
+    background: #1a1a1a;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+
+.about-service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    background: #ffffff;
+    color: #111111;
+    border-radius: 6px;
+    font-size: 22px;
+}
+
+.about-service-card h3,
+.about-service-card h4 {
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.about-service-card p {
+    color: #aaaaaa;
+}
+
+/* =========================================================
+   PAGE HERO
+   ========================================================= */
+
+.page-hero,
+.contact-hero {
+    padding: 110px 0;
+    background: #f7f7f7;
+}
+
+.page-hero h1,
+.contact-hero h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-main-section {
+    background: #ffffff;
+}
+
+.contact-info-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.contact-info-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+.contact-info-link {
+    color: #111111;
+    font-weight: 700;
+}
+
+.contact-form-card {
+    padding: 40px;
+    background: #f7f7f7;
+    border-radius: 8px;
+}
+
+.contact-form-card .form-control,
+.contact-form-card .form-select {
+    min-height: 52px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+.contact-form-card textarea.form-control {
+    min-height: 150px;
+}
+
+.contact-form-card .form-control:focus,
+.contact-form-card .form-select:focus {
+    border-color: #111111;
+    box-shadow: none;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+footer {
+    background: #111111 !important;
+}
+
+footer a {
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: #ffffff !important;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 991px) {
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .damcom-hero {
+        min-height: auto;
+        padding: 70px 0;
+    }
+
+    .damcom-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-product-image {
+        padding: 0;
+        margin-top: 40px;
+    }
+
+    .navbar .nav-link {
+        padding: 10px 0 !important;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .page-hero,
+    .contact-hero {
+        padding: 70px 0;
+    }
+
+    .damcom-hero h1 {
+        font-size: 42px;
+    }
+
+    .section-title {
+        font-size: 34px;
+    }
+
+    .contact-form-card {
+        padding: 25px;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+}
